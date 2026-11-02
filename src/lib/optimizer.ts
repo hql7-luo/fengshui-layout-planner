@@ -964,7 +964,7 @@ export function generateCandidatePlans(input: OptimizerInput): OptimizationResul
     ...(solvable[0].maximumWall ? [solvable[0].maximumWall] : []),
   ]);
 
-  const partial = reasons.length ? ['部分问题受结构限制无法彻底解决 —— ' + reasons.join('；')] : [];
+  const partial = reasons.length ? ['部分问题受结构限制无法彻底解决：' + reasons.join('；')] : [];
 
   const planA = buildPlan('A', '方案 A · ' + planTitle(solvable[0].type, 'minimal') + '（最小改动）', ctx, modsA, [
       '改动范围最小、造价最低，仅处理优先级最高的结构问题。',

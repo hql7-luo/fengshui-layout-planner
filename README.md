@@ -247,13 +247,13 @@ fengshui-layout-planner/
 ```
 标记元素 (PlanElement[])
    ↓
-buildContext()         — 分类房间/门窗/家具，计算包围盒、就近归属、米/像素换算
+buildContext()         - 分类房间/门窗/家具，计算包围盒、就近归属、米/像素换算
    ↓
-RULES[].evaluate(ctx)  — 每条规则返回命中(Hit[])，含涉及元素、标记点、说明
+RULES[].evaluate(ctx)  - 每条规则返回命中(Hit[])，含涉及元素、标记点、说明
    ↓
-analyzePlan()          — 应用重复命中衰减，扣减五维分类分，排序，计算总分
+analyzePlan()          - 应用重复命中衰减，扣减五维分类分，排序，计算总分
    ↓
-AnalysisResult         — 总分 + 五维分 + 问题列表
+AnalysisResult         - 总分 + 五维分 + 问题列表
 ```
 
 关键设计：
@@ -373,3 +373,5 @@ npm run lint && npm run typecheck && npm run test && npm run build && npm run te
 - 所有结构调整均为概念候选方案；本工具不提供施工级建筑设计、结构计算、消防审查或管线设计。
 - 本工具不是算命服务，不承诺或暗示能够改变命运、保证健康或保证财富。
 - 实际施工必须由建筑师、结构设计师、物业或相关专业人员审核确认。
+
+罗浩绮的独立项目。我确定问题，核对数据和结果，并决定结论；代码实现借助了 AI 工具。

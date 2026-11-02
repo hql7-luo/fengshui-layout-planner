@@ -159,3 +159,5 @@ Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS v4 · react-ko
 - Structural changes are conceptual candidates. This tool does not provide construction-grade architecture, structural calculations, fire review, or utility design.
 - This is not fortune telling and makes no promise about changing fate or guaranteeing health or wealth.
 - Actual work must be reviewed by qualified architects, structural designers, property management, or other relevant professionals.
+
+Independent project by Haoqi Luo. I chose the question, checked the data and results, and decided the conclusions. AI coding tools helped with the implementation.
